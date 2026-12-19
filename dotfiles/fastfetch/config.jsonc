@@ -1,0 +1,382 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+    "logo": {
+        "type": "kitty-direct",
+        "source": "~/.config/fastfetch/logos/ascii_penguin_on_acid.png",
+        "color": {
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": "",
+            "6": "",
+            "7": "",
+            "8": "",
+            "9": ""
+        },
+        "width": 50,
+        "height": 20,
+        "padding": {
+            "top": 2,
+            "left": 1,
+            "bottom": 0,
+            "right": 2
+        },
+        "printRemaining": true,
+        "preserveAspectRatio": false,
+        "cache": true,
+        "position": "left",
+        "animationFrame": 1,
+        "chafa": {
+            "fgOnly": false,
+            "symbols": "block+border+space-wide-inverted"
+        }
+    },
+
+    "display": {
+        "stat": false,
+        "pipe": false,
+        "showErrors": false,
+        "disableLinewrap": false,
+        "hideCursor": false,
+        "separator": ": ",
+        "color": {
+            "keys": "blue",
+            "title": "yellow",
+            "output": "",
+            "separator": ""
+        },
+        "brightColor": true,
+        "duration": {
+            "abbreviation": false,
+            "spaceBeforeUnit": "default"
+        },
+        "size": {
+            "maxPrefix": "YB",
+            "binaryPrefix": "iec",
+            "ndigits": 2,
+            "spaceBeforeUnit": "default"
+        },
+        "temp": {
+            "unit": "D",
+            "ndigits": 1,
+            "color": {
+                "green": "32",
+                "yellow": "93",
+                "red": "91"
+            },
+            "spaceBeforeUnit": "default"
+        },
+        "percent": {
+            "type": [
+                "num",
+                "num-color"
+            ],
+            "ndigits": 0,
+            "color": {
+                "green": "32",
+                "yellow": "93",
+                "red": "91"
+            },
+            "spaceBeforeUnit": "default",
+            "width": 0
+        },
+        "bar": {
+            "char": {
+                "elapsed": "■",
+                "total": "-"
+            },
+            "border": {
+                "left": "[ ",
+                    "right": " ]",
+                    "leftElapsed": "",
+                    "rightElapsed": ""
+            },
+            "color": {
+                "elapsed": "auto",
+                "total": "97",
+                "border": "97"
+            },
+            "width": 10
+        },
+        "fraction": {
+            "ndigits": 2,
+            "trailingZeros": "default"
+        },
+        "noBuffer": false,
+        "key": {
+            "width": 20,
+            "type": "string",
+            "paddingLeft": 0,
+            "language": "en"
+        },
+        "freq": {
+            "ndigits": 2,
+            "spaceBeforeUnit": "default"
+        },
+        "constants": []
+    },
+
+    "general": {
+        "thread": true,
+        "processingTimeout": 5000,
+        "detectVersion": true,
+        "playerName": "",
+        "dsForceDrm": false
+    },
+
+    "modules": [
+        {
+            "type": "title",
+            "key": " ",
+            "keyIcon": "",
+            "fqdn": false,
+            "color": {
+                "user": "",
+                "at": "",
+                "host": ""
+            }
+        },
+        {
+            "type": "separator",
+            "string": "-",
+            "outputColor": "",
+            "times": 0
+        },
+        {
+            "type": "os",
+            "keyIcon": ""
+        },
+        {
+            "type": "bios",
+            "keyIcon": ""
+        },
+        {
+            "type": "bootmgr",
+            "keyIcon": ""
+        },
+        {
+            "type": "kernel",
+            "keyIcon": ""
+        },
+        {
+            "type": "initsystem",
+            "keyIcon": "󰿄"
+        },
+        {
+            "type": "uptime",
+            "keyIcon": ""
+        },
+        {
+            "type": "packages",
+            "keyIcon": "󰏖",
+            "disabled": [
+                "apk"
+            ],
+            "combined": false
+        },
+        {
+            "type": "shell",
+            "keyIcon": ""
+        },
+        {
+            "type": "editor",
+            "keyIcon": "󱞎"
+        },
+
+        "break",
+
+        {
+            "type": "brightness",
+            "keyIcon": "󰯪",
+            "ddcciSleep": 10,
+            "percent": {
+                "green": 100,
+                "yellow": 100,
+                "type": 0
+            },
+            "compact": true
+        },
+        {
+            "type": "de",
+            "keyIcon": ""
+        },
+        {
+            "type": "wm",
+            "keyIcon": "",
+            "detectPlugin": true
+        },
+        {
+            "type": "wmtheme",
+            "keyIcon": "󰓸"
+        },
+        {
+            "type": "theme",
+            "keyIcon": "󰉼"
+        },
+        {
+            "type": "icons",
+            "keyIcon": ""
+        },
+        {
+            "type": "font",
+            "keyIcon": ""
+        },
+        {
+            "type": "cursor",
+            "keyIcon": "󰆿"
+        },
+        {
+            "type": "terminal",
+            "keyIcon": ""
+        },
+        {
+            "type": "terminalfont",
+            "keyIcon": ""
+        },
+
+        "break",
+
+        {
+            "type": "tpm",
+            "keyIcon": ""
+        },
+        {
+            "type": "cpu",
+            "keyIcon": "",
+            "temp": false,
+            "showPeCoreCount": true,
+            "tempSensor": ""
+        },
+        {
+            "type": "gpu",
+            "keyIcon": "󰾲",
+            "driverSpecific": false,
+            "detectionMethod": "pci",
+            "temp": false,
+            "hideType": "none",
+            "percent": {
+                "green": 50,
+                "yellow": 80,
+                "type": 0
+            }
+        },
+        {
+            "type": "memory",
+            "keyIcon": "",
+            "percent": {
+                "green": 50,
+                "yellow": 80,
+                "type": 3
+            }
+        },
+        {
+            "type": "swap",
+            "percent": {
+                "green": 50,
+                "yellow": 80,
+                "type": 0
+            },
+            "keyIcon": "󰓡",
+            "separate": false
+        },
+        {
+            "type": "disk",
+            "keyIcon": "",
+            "showRegular": true,
+            "showExternal": true,
+            "showHidden": false,
+            "showSubvolumes": false,
+            "showReadOnly": true,
+            "showUnknown": false,
+            "folders": "",
+      "hideFolders": "/efi:/boot:/boot/*",
+      "hideFS": "",
+      "useAvailable": false,
+      "percent": {
+        "green": 50,
+        "yellow": 80,
+        "type": 0
+      }
+    },
+    {
+      "type": "poweradapter",
+      "keyIcon": "󰚥"
+    },
+    {
+      "type": "player",
+      "keyIcon": "󰥠"
+    },
+    {
+      "type": "media",
+      "keyIcon": "",
+      "percent": {
+        "green": 100,
+        "yellow": 100,
+        "type": 0
+      }
+    },
+
+    "break",
+
+    {
+      "type": "localip",
+      "keyIcon": "󰩟",
+      "showIpv4": true,
+      "showIpv6": false,
+      "showMac": false,
+      "showLoop": false,
+      "showPrefixLen": true,
+      "showMtu": false,
+      "showSpeed": false,
+      "showFlags": false,
+      "compact": true,
+      "defaultRouteOnly": true,
+      "showAllIps": false,
+      "namePrefix": ""
+    },
+    {
+      "type": "dns",
+      "keyIcon": "󰇖",
+      "showType": "both"
+    },
+    {
+      "type": "wifi",
+      "keyIcon": "",
+      "percent": {
+        "green": 75,
+        "yellow": 50,
+        "type": 0
+      }
+    },
+    {
+      "type": "netio",
+      "key": "NetWork I/O",
+    },
+
+    "break",
+
+    {
+      "type": "version",
+      "keyIcon": ""
+    },
+
+    "break",
+
+    {
+      "type": "colors",
+      "key": " ",
+      "keyIcon": "",
+      "symbol": "round",
+      "paddingLeft": 0,
+      "block": {
+        "width": 10,
+        "range": [
+          0,
+          30
+        ]
+      },
+      "brightness": "default"
+    }
+  ]
+}

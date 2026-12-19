@@ -1,0 +1,39 @@
+
+configuration {
+	display-drun: "Applications:";
+	display-window: "Windows:";
+	drun-display-format: "{icon} {name}";
+	font: "Caskaydia Cove Nerd Font Medium 15";
+	modi: "window,run,drun,filebrowser,emoji";
+	icon-theme: "Papirus";
+
+
+    filebrowser {
+       directory: "/home";
+       sorting-method: "name";
+       directories-first: true;
+       show-hidden: false;
+       command: "xdg-open";
+    }
+
+}
+
+
+//@theme "/dev/null"
+
+* {
+	bg: #11121D;
+	bg-alt: #444b6a;
+
+	fg: #FFFFFF;
+	fg-alt: #787c99;
+
+	background-color: @bg;
+
+	border: 0;
+	margin: 0;
+	padding: 0;
+	spacing: 0;
+}
+
+@theme "~/.config/rofi/themes/firsttheme.rasi"

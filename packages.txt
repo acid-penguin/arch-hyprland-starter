@@ -1,0 +1,54 @@
+# Hyprland desktop
+hyprland
+hypridle
+hyprlock
+hyprpaper
+hyprlauncher
+hyprshot
+waybar
+
+# Terminal and shell
+kitty
+starship
+fastfetch
+
+# Application launcher
+rofi
+rofi-emoji
+
+# Audio
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+pavucontrol
+
+# Fonts and icons
+ttf-cascadia-code-nerd
+noto-fonts-emoji
+papirus-icon-theme
+adwaita-cursors
+
+# Neovim and development
+neovim
+lua-language-server
+tree-sitter-cli
+base-devel
+git
+ripgrep
+fd
+curl
+tar
+unzip
+
+# Desktop integration
+xdg-utils
+wl-clipboard
+
+# Utilities
+brightnessctl
+playerctl
+rsync
+
+# Web browser
+firefox
